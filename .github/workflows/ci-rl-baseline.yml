@@ -1,0 +1,13 @@
+name: Rate limit test (baseline)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  ci:
+    uses: wisyhambolu/altis-dev-tools/.github/workflows/module-ci.yml@rl-baseline
+    with:
+      altis-package: altis/cms
+    secrets:
+      DOCKER_USERNAME: ${{ secrets.DOCKER_USERNAME }}
+      DOCKER_PASSWORD: ${{ secrets.DOCKER_PASSWORD }}
