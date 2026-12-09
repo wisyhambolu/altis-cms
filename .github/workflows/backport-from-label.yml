@@ -13,4 +13,4 @@ jobs:
   backport:
     if: github.event.pull_request.merged == true
     # Test caller for humanmade/backport-workflow update-actions-node24.
-    uses: wisyhambolu/backport-workflow/.github/workflows/backport-module.yml@update-actions-node24
+    uses: ./.github/workflows/backport-module.yml
